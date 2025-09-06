@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Photography & Art</title>
+        <style>
+            /* reset */
+            *{
+                margin: 0;
+                padding: 0%;
+                box-sizing: border-box;
+            }
+
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #111;
+                color: #fff;
+                line-height: 1.6;
+            }
+
+            /* navbar */
+            header{
+                background: #000;
+                padding: 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+            }
+
+            header h1{
+                font-size: 24px;
+                color: teal;
+            }
+
+            nav ul{
+                list-style: none;
+                display: flex;
+                gap: 20px;
+            }
+
+            nav ul li a{
+                color: #fff;
+                text-decoration: none;
+                font-weight: bold;
+                transition: color 0.3s;
+            }
+
+            nav ul li a:hover{
+                color:teal;
+            }
+
+            /* hero section */
+            .hero{
+                height: 100vh;
+                background: url('background1.png') no-repeat center center/cover;
+                no-repeat center center/cover;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                color: white;
+            }
+            .hero h2{
+                font-size: 50px;
+                background: rgba(0,0,0,0.6);
+                padding: 20px 40px;
+                border-radius: 10px;
+            }
+            /* Gallary */
+            .gallary{
+                padding: 60px, 20px;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+            .gallary img{
+                width: 100%;
+                border-radius: 10px;
+                transition: transform 0.3s;
+                
+            }
+            .gallary img:hover{
+                transform: scale(1.05);
+            }
+
+            /* About */
+            .about{
+                padding: 60px 20px;
+                text-align: center;
+                background: #1a1a1a;
+            }
+            .about h2{
+                color:teal;
+                margin-bottom: 20px;
+            }
+            .about p{
+                max-width: 700px;
+                margin: 0 auto;
+                font-size: 18px;
+            }
+
+             /* Footer */
+
+             footer{
+                background: #000;
+                text-align: center;
+                padding: 20px;
+                margin-top: 40px;
+             }
+
+             footer p{
+                color:#777;
+             }
+        </style>
+    </head>
+    <body>
+        <!--Navbar-->
+        <header>
+            <h1>My Photography</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Gallary</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">contact</a></li>
+                    
+                </ul>
+            </nav>
+        </header>
+
+        <!--Gallary-->
+        <section class="hero">
+            <h2>Capturing Moments, Creating Art</h2>
+      </section>
+
+      <!--Gallary-->
+      <section class="gallary">
+        <img src="image1.jpg" alt="Gallary image">
+        <img src="image3.png" alt="Gallary image">
+        <img src="image6.jpg" alt="Gallary image">
+        <img src="horse.jpg"  alt="Gallary image">
+        <img src="homewallpaoer.jpg"  alt="Gallary image">
+    </section>
+
+    <!--About-->
+    <section class="about">
+        <h2>About me</h2>
+        <p>
+            I’m a passionate photographer and artist, blending light, colors, and emotions 
+            into visual stories. My goal is to capture unique perspectives that inspire 
+            creativity and connect with people on a deeper level.
+        </p>
+    </section>
+
+    <!--Footer-->
+    <footer>
+        <p>&copy; 2025 My Photography. All rights reserved. </p>
+    </footer>
+    </body>
+</html>

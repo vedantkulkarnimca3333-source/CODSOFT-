@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width,initial scale=1.0">
+        <title>MY PORTFOLIO</title>
+        <style>
+            {
+                margin: 0;
+                padding: 0;
+                box-sizing:border-box;
+
+            }
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background: #f4f4f4;
+                color:#333;
+                line-height: 1.6;
+            }
+
+            /* Navbar */
+            nav{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background: #222;
+                padding: 15px 40px;
+            }
+
+            nav .logo{
+                color: #fff;
+                font-size: 1.3rem;
+                font-weight: bold;
+             }
+
+             nav ul{
+                list-style: none;
+                display: flex;
+             }
+             nav ul li{
+                margin-left: 20px;
+             }
+
+             nav ul li a{
+                text-decoration: none;
+                color: #fff;
+                transition: 0.3s;
+             }
+
+             nav ul li a:hover{
+                color: #3498db;
+             }
+
+             /* sections */
+             section{
+                padding: 60px 10%;
+             }
+
+             h2{
+                text-align: center;
+                margin-bottom: 20px;
+                color: #222;
+             }
+
+            /* Header section */
+            .hero{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background: #333;
+                color: #fff;
+                padding: 80px 10%;
+            }
+
+            .hero-text{
+                max-width: 50%;
+
+            }
+
+            .hero-text h1{
+                font-size: 2.5rem;
+            }
+
+            .hero-text p{
+                margin: 20px 0;
+            }
+
+            .btn{
+                background: #3498db;
+                color: #fff;
+                padding: 10px 20px;
+                text-decoration:none;
+                border-radius: 5px;
+                transition: 0.3s;
+                display:inline-block;
+            }
+
+            .btn:hover{
+                background: #2980b9;
+            }
+
+            .hero img{
+                max-width: 300px;
+                border-radius: 10px;
+            }
+
+            /* about section */
+            .about{
+                display: flex;
+                align-items: center;
+                background: #fff;
+
+            }
+
+            .about img{
+                width: 200px;
+                border-radius: 10px;
+                margin-right: 30px;
+            }
+
+            .about-text a{
+                display: inline-block;
+                background: #3498db;
+                color: #fff;
+                padding: 10px 20px;
+                text-decoration: none;
+                border-radius: 5px;
+            }
+
+            /* skill section */
+            #skill ui{
+                list-style: none;
+                max-width: 600px;
+                margin:auto;
+            }
+
+            #skill ul li{
+                background: #ecf0f1;
+                margin: 10px 0:
+                padding: 10px;
+                border-radius:5px;
+            }
+
+            /* projects section */
+            .projects{
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+
+            .project{
+                background: #fff;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0,1);
+            }
+
+            .project img{
+                width: 100%;
+                border-radius: 5px;
+                margin-bottom: 10px;
+            }
+
+            /* contact section */
+            .contact p{
+                text-align: center;
+                margin: 5px 0;
+            }
+
+
+            /*  footer */
+            footer{
+                text-align: center;
+                background: #222;
+                color: #fff;
+                padding: 20px;
+            }
+          </style>
+     
+    </head>
+</html>
+<body>
+
+
+    <!--navbar-->
+    <nav>
+        <div class="logo">My Portfolio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </nav>
+
+    </nav>
+
+    <!--header section-->
+    <section class="hero" id="home">
+        <div class="hero-text">
+          <h1>Vedant Kulkarni</h1>  
+          <p> Software engineer| web developer | data Engineer| MCA Student</p>
+          <a href="#contact" class=":btn"> Contact me</a>
+        </div>
+        <img src="profile.png" alt="Profile photo">
+    </section>
+
+    <!--about section-->
+    <section class="About" id="About">
+        <img src="profile.png" alt="About photo">
+        <div class="about-text">
+            <h2>About me</h2>
+            <p>I am a passionate developer with expertise in software engineering and data engineering. I love solving problems, building projects, and learning new technologies.</p>
+            <a href="resume.pdf" download>Download resume</a>
+        </div>
+    </section>
+
+
+
+
+    <!--Skill section-->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li> HTML CSS ,javascript</li>
+            <li> Python,java </li>
+            <li> SQL& Databases</li>
+            <li> Data engineering</li>
+            <li> Data analyst</li>
+            <li> problem solving</li>
+        </ul>
+    </section>
+
+    <!--Projects section-->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project">
+            <img src="project1.png" alt="project 1"
+            <h3>coffeeshop websites</h3>
+            <p> Coffeeshop management system built with HTML and CSS</p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!--contact section-->
+    <section id="contact" class="contact">
+        <h2>Contact me</h2>
+        <p> Email: Vedantkulkarnibba27@gmail.com</p>
+        <p> Phone +9172761170**</p>
+    </section>
+
+    <!--footer-->
+    <footer>
+        <p>&copy; 2025 Vedant . All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
